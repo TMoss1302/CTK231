@@ -113,8 +113,6 @@ h1 {
 
 .socials :hover {
   background-image: linear-gradient(red, red, red, black, black, black, white);
-font-size: 80px;
-transition: all 1s;
 }
 
 main {
@@ -149,6 +147,8 @@ main p {
   text-align: justify;
   background-color: white;
   font-size: 18px;
+  padding: 20px;
+  padding-bottom: 0;
 
 
   }
@@ -209,6 +209,7 @@ li img {
   background-color: white;
   margin-bottom: 0;
   margin-top: 0;
+  padding: 10px;
 }
 
 .main3 {
